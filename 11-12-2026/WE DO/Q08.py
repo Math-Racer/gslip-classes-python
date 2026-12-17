@@ -1,0 +1,13 @@
+t1=(1,3,5,7,9)
+t2=(2,4,6,8,10)
+print('Concatenated Tuple:',t1+t2)
+t1=t1+(6,)
+print('After appending 6:',t1)
+print('After appending 7, 8, 9:',t1+(7,8,9))
+print('Repeated Tuple (3 times):',('Hello','World')*3)
+print('Repeated Tuple (4 times):',('Hello',)*4)
+t5=('Red','Green','Blue')
+print("'Green' in tuple5:",'Green' in t5)
+print("'Green' not in tuple5:",'Green' not in t5)
+
+print(t5+'abc')

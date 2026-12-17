@@ -1,0 +1,6 @@
+t=(10,20,30,40,50,60,70,80)
+print('Index 2 to 6:',t[2:7])
+print('All elements:',t[0:len(t)])
+print('Beginning to index 4:',t[:5])
+print('Index 2 to end:',t[2:])
+print('First index greater than second:',t[5:2])
